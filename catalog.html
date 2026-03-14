@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Catalog - Scriptoria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <img src="logo.jpg" alt="Logo">
+                    <h1>Scriptoria</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html" class="active">Catalog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li class="cart-icon" id="cartIcon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="catalog-header">
+        <div class="container">
+            <h1>Our Book Collection</h1>
+            <p>Discover our extensive collection of books across all genres. Find your next favorite read and purchase from us!.</p>
+        </div>
+    </section>
+
+    <section class="catalog">
+        <div class="container">
+            <div class="catalog-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search books...">
+                </div>
+                <div class="filter-controls">
+                    <select name="genre">
+                        <option value="all">Book Type</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="non-fiction">Non-Fiction</option>
+                        <option value="fantasy">Fantasy</option>
+                        <option value="mystery">Mystery</option>
+                        <option value="romance">Romance</option>
+                        <option value="sci-fi">Science Fiction</option>
+                        <option value="biography">Biography</option>
+                        <option value="history">History</option>
+                        <option value="children">Children's</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="top-authors">
+        <div class="container">
+            <h2 class="section-title">Top Ranked Authors This Month</h2>
+            <div class="table-container">
+                <table class="authors-table">
+                    <thead>
+                        <tr>
+                            <th class="table-rank">Rank</th>
+                            <th>Author</th>
+                            <th>Books Published</th>
+                            <th>Average Rating</th>
+                            <th>Most Popular Book</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="table-rank">1</td>
+                            <td>
+                                <div class="table-author">
+                                    <div class="table-author-info">
+                                        <h4>J.K. Rowling</h4>
+                                        <p>Fantasy, Fiction</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="table-books">24</td>
+                            <td class="table-rating">
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="10" class="rating-slider" disabled>
+                                    <span class="rating-number">10/10</span>
+                                </div>
+                            </td>
+                            <td class="table-popular-book">Harry Potter Series</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">2</td>
+                            <td>
+                                <div class="table-author">
+                                    <div class="table-author-info">
+                                        <h4>Stephen King</h4>
+                                        <p>Horror, Thriller</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="table-books">63</td>
+                            <td class="table-rating">
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="8" class="rating-slider" disabled>
+                                    <span class="rating-number">8/10</span>
+                                </div>
+                            </td>
+                            <td class="table-popular-book">The Shining</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">3</td>
+                            <td>
+                                <div class="table-author">
+                                    <div class="table-author-info">
+                                        <h4>Agatha Christie</h4>
+                                        <p>Mystery, Crime</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="table-books">85</td>
+                            <td class="table-rating">
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="7" class="rating-slider" disabled>
+                                    <span class="rating-number">7/10</span>
+                                </div>
+                            </td>
+                            <td class="table-popular-book">Murder on the Orient Express</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">4</td>
+                            <td>
+                                <div class="table-author">
+                                    <div class="table-author-info">
+                                        <h4>Dan Brown</h4>
+                                        <p>Thriller, Mystery</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="table-books">12</td>
+                            <td class="table-rating">
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="9" class="rating-slider" disabled>
+                                    <span class="rating-number">9/10</span>
+                                </div>
+                            </td>
+                            <td class="table-popular-book">The Da Vinci Code</td>
+                        </tr>
+                        <tr>
+                            <td class="table-rank">5</td>
+                            <td>
+                                <div class="table-author">
+                                    <div class="table-author-info">
+                                        <h4>Jane Austen</h4>
+                                        <p>Romance, Classic</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="table-books">7</td>
+                            <td class="table-rating">
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="7" class="rating-slider" disabled>
+                                    <span class="rating-number">7/10</span>
+                                </div>
+                            </td>
+                            <td class="table-popular-book">Pride and Prejudice</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="books-collection">
+        <div class="container">
+            <h2 class="section-title">Book collection</h2>
+            <div class="books-grid">
+                <div class="book-card" data-book="1">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/71FxgtFKcQL._AC_UF1000,1000_QL80_.jpg" alt="To Kill a Mockingbird">
+                    </div>
+                    <div class="book-info">
+                        <h3>To Kill a Mockingbird</h3>
+                        <p>by Harper Lee</p>
+                        <div class="book-price">
+                            <span class="price">Rs.750.00</span>
+                            <button class="buy-btn" data-book="1">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="2">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL._AC_UF1000,1000_QL80_.jpg" alt="1984">
+                    </div>
+                    <div class="book-info">
+                        <h3>1984</h3>
+                        <p>by George Orwell</p>
+                        <div class="book-price">
+                            <span class="price">Rs.680.00</span>
+                            <button class="buy-btn" data-book="2">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="3">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/71Q1tPupKjL._AC_UF1000,1000_QL80_.jpg" alt="Pride and Prejudice">
+                    </div>
+                    <div class="book-info">
+                        <h3>Pride and Prejudice</h3>
+                        <p>by Jane Austen</p>
+                        <div class="book-price">
+                            <span class="price">Rs.620.00</span>
+                            <button class="buy-btn" data-book="3">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="4">
+                    <div class="book-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.2rEyDZToTEGLPYNKG4AGGQHaKX?rs=1&pid=ImgDetMain&o=7&rm=3" alt="hobbit">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Hobbit</h3>
+                        <p>by J.R.R. Tolkien</p>
+                        <div class="book-price">
+                            <span class="price">Rs.850.00</span>
+                            <button class="buy-btn" data-book="4">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="5">
+                    <div class="book-image">
+                        <img src="https://www.bookishelf.com/wp-content/uploads/2020/02/Book-Review-The-Kite-Runner-by-Khaled-Hosseini.jpg" alt="The Kite Runner">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Kite Runner</h3>
+                        <p>by Khaled Hosseini</p>
+                        <div class="book-price">
+                            <span class="price">Rs.800.00</span>
+                            <button class="buy-btn" data-book="5">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="6">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/91IMwiZCOHL._SL1500_.jpg" alt="The Hunger Games">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Hunger Games</h3>
+                        <p>by Suzanne Collins</p>
+                        <div class="book-price">
+                            <span class="price">Rs.780.00</span>
+                            <button class="buy-btn" data-book="6">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="bookModal">
+        <div class="book-modal">
+            <div class="modal-image">
+                <img id="modalBookImage" src="" alt="Book Image">
+            </div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="modalBookTitle">Book Title</h2>
+                        <p class="modal-author" id="modalBookAuthor">Author Name</p>
+                    </div>
+                    <button class="close-modal" id="closeModal">&times;</button>
+                </div>
+                
+                <fieldset class="rating-fieldset">
+                    <legend class="rating-legend">Book Rating</legend>
+                    <div class="rating-container">
+                        <input type="range" class="modal-rating-slider" min="0" max="10" step="0.1" value="8.5" disabled>
+                        <span class="modal-rating-value" id="modalRatingValue">8.5 / 10</span>
+                    </div>
+                </fieldset>
+                
+                <div class="modal-description" id="modalBookDescription">
+                    Book description will appear here...
+                </div>
+                
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Type</span>
+                        <span class="detail-value" id="modalBookType">Adventure</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Rating</span>
+                        <span class="detail-value" id="modalBookRating">8.5/10</span>
+                    </div>
+                </div>   
+                
+                <div class="modal-actions">
+                    <div class="modal-price" id="modalBookPrice">Rs.500.00</div>
+                    <button class="modal-buy-btn" id="modalAddToCart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart" id="emptyCart">
+                <i class="fas fa-shopping-cart" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rs.0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">Scriptoria</div>
+                <div class="footer-tagline">LA CASA DEI LIBRI !</div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Scriptoria | Contact: 0112600600 | info@scriptoria.lk</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="catalog.js"></script>
+</body>
+</html>

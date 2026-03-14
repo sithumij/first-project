@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Scriptoria</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <img src="logo.jpg" alt="Logo">
+                    <h1>Scriptoria</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                        <li class="cart-icon">
+                            <a href="checkout.html">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="cart-count">0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you. Get in touch with us!</p>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="container">
+                
+                <div class="contact-info-cards">
+                    <div class="info-card">
+                        <h3>Phone Number</h3>
+                        <p>011 2600 600</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Email Address</h3>
+                        <p>info@scriptoria.lk</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Work Hours</h3>
+                        <p>Monday - Saturday: 9am - 6pm</p>
+                    </div>
+                </div>
+
+               
+                <div class="contact-form-container">
+                    <h2>Share your review with us!</h2>
+                    <form id="contactForm">
+                        <fieldset>
+                            <legend>Contact Information</legend>
+                            <div class="form-group">
+                                <label for="name">Full Name:</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="gender">Gender:</label>
+                                    <select id="gender" name="gender">
+                                        <option value="">Select Gender</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Rather not to say">Rather not to say</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email Address:</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message:</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="feedback">Additional Feedback:</label>
+                                <textarea id="feedback" name="feedback" rows="4"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="rating">Rate Us (0-10):</label>
+                                <div class="rating-box">
+                                    <input type="range" min="0" max="10" value="8" class="rating-slider" id="rateSlider" name="rating">
+                                    <span class="rating-number" id="rateValue">8/10</span>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">Scriptoria</div>
+                <div class="footer-tagline">LA CASA DEI LIBRI !</div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Scriptoria | Contact: 0112600600 | info@scriptoria.lk</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

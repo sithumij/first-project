@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scriptoria - LA CASA DEI LIBRI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <img src="logo.jpg" alt="Logo">
+                    <h1>Scriptoria</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="home.html" class="active">Home</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li class="cart-icon" id="cartIcon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-line"></div>
+                    <h1>Discover Your Favourite Books - Buy it from us!</h1>
+                    <p>Explore our collection of classic and modern books. Every page is a journey into imagination.</p>
+                    <a href="catalog.html" class="btn">Browse Books</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.stockcake.com/public/c/a/3/ca37cf21-9cae-4fd6-b0da-768ce6daeec2_large/antique-book-stack-stockcake.jpg" 
+                         alt="Books Collection" 
+                         usemap="#bookmap">
+                    
+                    <map name="bookmap">
+                        <area shape="rect" coords="180,50,320,120" alt="Classic Novels" href="catalog.html#classics" title="Classic Novels Collection">
+                    </map>
+                    
+                    <div class="map-tooltip" id="mapTooltip"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="popular">
+        <div class="container">
+            <h2 class="section-title">Popular Sellings</h2>
+            <div class="books-grid">
+                <div class="book-card" data-book="1">
+                    <div class="book-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.tvO4VdHjPlTxTVxwg5qWoQHaLX?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Famous Five">
+                    </div>
+                    <div class="book-info">
+                        <h3>Famous Five</h3>
+                        <p>Adventure by Enid Blyton</p>
+                        <div class="book-price">
+                            <span class="price">Rs.500.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card" data-book="2">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/81YOuOGFCJL._AC_UF1000,1000_QL80_.jpg" alt="Harry Potter">
+                    </div>
+                    <div class="book-info">
+                        <h3>Harry Potter</h3>
+                        <p>Fantasy by J.K. Rowling</p>
+                        <div class="book-price">
+                            <span class="price">Rs.1225.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card" data-book="3">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/91GoCrV6emL.jpg" alt="One Hundred Years of Solitude">
+                    </div>
+                    <div class="book-info">
+                        <h3>One Hundred Years of Solitude</h3>
+                        <p>Magical Realism by Gabriel García Márquez</p>
+                        <div class="book-price">
+                            <span class="price">Rs.975.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card" data-book="4">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/71zHDXu1TaL._AC_UF1000,1000_QL80_.jpg" alt="The Alchemist">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Alchemist</h3>
+                        <p>Philosophical Fiction by Paulo Coelho</p>
+                        <div class="book-price">
+                            <span class="price">Rs.550.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card" data-book="5">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/711MYEbNGVL._SY466_.jpg" alt="The Little Prince">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Little Prince</h3>
+                        <p>Classic by Antoine de Saint-Exupéry</p>
+                        <div class="book-price">
+                            <span class="price">Rs.865.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="book-card" data-book="6">
+                    <div class="book-image">
+                        <img src="https://m.media-amazon.com/images/I/71zl4XJfvaL._SY342_.jpg" alt="Wimpy Kids">
+                    </div>
+                    <div class="book-info">
+                        <h3>Wimpy Kids</h3>
+                        <p>Humor by Jeff Kinney</p>
+                        <div class="book-price">
+                            <span class="price">Rs.1000.00</span>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="bookModal">
+        <div class="book-modal">
+            <div class="modal-image">
+                <img id="modalBookImage" src="" alt="Book Image">
+            </div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title" id="modalBookTitle">Book Title</h2>
+                        <p class="modal-author" id="modalBookAuthor">Author Name</p>
+                    </div>
+                    <button class="close-modal" id="closeModal">&times;</button>
+                </div>
+                
+                <fieldset class="rating-fieldset">
+                    <legend class="rating-legend">Book Rating</legend>
+                    <div class="rating-container">
+                        <input type="range" class="rating-slider" min="0" max="10" step="0.1" value="8.5" disabled>
+                        <span class="rating-value" id="modalRatingValue">8.5 / 10</span>
+                    </div>
+                </fieldset>
+                
+                <div class="modal-description" id="modalBookDescription">
+                    Book description will appear here...
+                </div>
+                
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Type</span>
+                        <span class="detail-value" id="modalBookType">Adventure</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Rating</span>
+                        <span class="detail-value" id="modalBookRating">8.5/10</span>
+                    </div>
+                </div>   
+                
+                <div class="modal-actions">
+                    <div class="modal-price" id="modalBookPrice">Rs.500.00</div>
+                    <button class="modal-buy-btn" id="modalAddToCart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart" id="emptyCart">
+                <i class="fas fa-shopping-cart" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rs.0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+        </div>
+    </div>
+   
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">Scriptoria</div>
+                <div class="footer-tagline">LA CASA DEI LIBRI !</div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Scriptoria | Contact: 0112600600 | info@scriptoria.lk</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
